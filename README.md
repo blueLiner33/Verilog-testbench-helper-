@@ -184,4 +184,4 @@ endmodule
 
 ## Author
 
-Your Name · [GitHub](https://github.com/your-username)
+Jack Albers · https://github.com/blueLiner33
